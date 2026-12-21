@@ -161,16 +161,56 @@ const EN = {
     close: "Close video",
     // poster: "/work/reel-1.webp" (image)  ·  video: "/work/reel-1.mp4" (file or https link)  — both optional
     items: [
-      { t: "by Ayat Sobhi, MedFrame Team", poster: "/videos/video3.webp", video: "/videos/video3.mp4" },
-      { t: "by Ayat Sobhi, MedFrame Team", poster: "/videos/super hero.webp", video: "/videos/super hero.mp4" },
-      { t: "by Ayat Sobhi, MedFrame Team", poster: "/videos/2_1.webp", video: "/videos/2_1.mp4" },
-      { t: "by Ayat Sobhi, MedFrame Team", poster: "/videos/video16_1.webp", video: "/videos/video16_1.mp4" },
-      { t: "by Ayat Sobhi, MedFrame Team", poster: "/videos/not all.webp", video: "/videos/not all.mp4" },
-      { t: "by Ayat Sobhi, MedFrame Team", poster: "/videos/6_1.webp", video: "/videos/6_1.mp4" },
-      { t: "by Mostafa sobhy, MedFrame Team", poster: "/videos/Comp 1_6.webp", video: "/videos/Comp 1_6.mp4" },
-      { t: "by Mostafa sobhy, MedFrame Team", poster: "/videos/Comp 1_7.webp", video: "/videos/Comp 1_7.mp4" },
-      { t: "by Mostafa sobhy, MedFrame Team", poster: "/videos/DR Shahen_Smile_Design.webp", video: "/videos/DR Shahen_Smile_Design.mp4" },
-      { t: "by Mostafa sobhy, MedFrame Team", poster: "/videos/DrAmmar_Depigmentation_reel.webp", video: "/videos/DrAmmar_Depigmentation_reel.mp4" },
+      {
+        t: "by Mostafa sobhy, MedFrame Team",
+        poster: "/videos/Comp 1_6.webp",
+        video: "/videos/Comp 1_6.mp4",
+      },
+      {
+        t: "by Ayat Sobhi, MedFrame Team",
+        poster: "/videos/super hero.webp",
+        video: "/videos/super hero.mp4",
+      },
+      {
+        t: "by Ayat Sobhi, MedFrame Team",
+        poster: "/videos/2_1.webp",
+        video: "/videos/2_1.mp4",
+      },
+      {
+        t: "by Ayat Sobhi, MedFrame Team",
+        poster: "/videos/video16_1.webp",
+        video: "/videos/video16_1.mp4",
+      },
+      {
+        t: "by Ayat Sobhi, MedFrame Team",
+        poster: "/videos/not all.webp",
+        video: "/videos/not all.mp4",
+      },
+      {
+        t: "by Mostafa sobhy, MedFrame Team",
+        poster: "/videos/DR Shahen_Smile_Design.webp",
+        video: "/videos/DR Shahen_Smile_Design.mp4",
+      },
+      {
+        t: "by Ayat Sobhi, MedFrame Team",
+        poster: "/videos/video3.webp",
+        video: "/videos/video3.mp4",
+      },
+      {
+        t: "by Mostafa sobhy, MedFrame Team",
+        poster: "/videos/Comp 1_7.webp",
+        video: "/videos/Comp 1_7.mp4",
+      },
+      {
+        t: "by Ayat Sobhi, MedFrame Team",
+        poster: "/videos/6_1.webp",
+        video: "/videos/6_1.mp4",
+      },
+      {
+        t: "by Mostafa sobhy, MedFrame Team",
+        poster: "/videos/DrAmmar_Depigmentation_reel.webp",
+        video: "/videos/DrAmmar_Depigmentation_reel.mp4",
+      },
     ],
     compare: {
       raw: "Raw footage",
@@ -425,18 +465,58 @@ const AR = {
   work: {
     title: "أعمال مختارة",
     play: "تشغيل الفيديو",
-  items: [
-    { t: "بواسطة آيات صبحى فريق MedFrame", poster: "/videos/video3.webp", video: "/videos/video3.mp4" },
-    { t: "بواسطة مصطفى صبحي، فريق MedFrame", poster: "/videos/Comp 1_6.webp", video: "/videos/Comp 1_6.mp4" },
-    { t: "بواسطة آيات صبحى فريق MedFrame", poster: "/videos/super hero.webp", video: "/videos/super hero.mp4" },
-    { t: "بواسطة آيات صبحى فريق MedFrame", poster: "/videos/2_1.webp", video: "/videos/2_1.mp4" },
-    { t: "بواسطة آيات صبحى فريق MedFrame", poster: "/videos/video16_1.webp", video: "/videos/video16_1.mp4" },
-    { t: "بواسطة آيات صبحى فريق MedFrame", poster: "/videos/not all.webp", video: "/videos/not all.mp4" },
-    { t: "بواسطة آيات صبحى فريق MedFrame", poster: "/videos/6_1.webp", video: "/videos/6_1.mp4" },
-    { t: "بواسطة مصطفى صبحي، فريق MedFrame", poster: "/videos/Comp 1_7.webp", video: "/videos/Comp 1_7.mp4" },
-    { t: "بواسطة مصطفى صبحي، فريق MedFrame", poster: "/videos/DR Shahen_Smile_Design.webp", video: "/videos/DR Shahen_Smile_Design.mp4" },
-    { t: "بواسطة مصطفى صبحي، فريق MedFrame", poster: "/videos/DrAmmar_Depigmentation_reel.webp", video: "/videos/DrAmmar_Depigmentation_reel.mp4" },
-  ],
+    items: [
+      {
+        t: "بواسطة مصطفى صبحي، فريق MedFrame",
+        poster: "/videos/Comp 1_6.webp",
+        video: "/videos/Comp 1_6.mp4",
+      },
+      {
+        t: "بواسطة آيات صبحي، فريق MedFrame",
+        poster: "/videos/super hero.webp",
+        video: "/videos/super hero.mp4",
+      },
+      {
+        t: "بواسطة آيات صبحي، فريق MedFrame",
+        poster: "/videos/2_1.webp",
+        video: "/videos/2_1.mp4",
+      },
+      {
+        t: "بواسطة آيات صبحي، فريق MedFrame",
+        poster: "/videos/video16_1.webp",
+        video: "/videos/video16_1.mp4",
+      },
+      {
+        t: "بواسطة آيات صبحي، فريق MedFrame",
+        poster: "/videos/not all.webp",
+        video: "/videos/not all.mp4",
+      },
+      {
+        t: "بواسطة مصطفى صبحي، فريق MedFrame",
+        poster: "/videos/DR Shahen_Smile_Design.webp",
+        video: "/videos/DR Shahen_Smile_Design.mp4",
+      },
+      {
+        t: "بواسطة آيات صبحي، فريق MedFrame",
+        poster: "/videos/video3.webp",
+        video: "/videos/video3.mp4",
+      },
+      {
+        t: "بواسطة مصطفى صبحي، فريق MedFrame",
+        poster: "/videos/Comp 1_7.webp",
+        video: "/videos/Comp 1_7.mp4",
+      },
+      {
+        t: "بواسطة آيات صبحي، فريق MedFrame",
+        poster: "/videos/6_1.webp",
+        video: "/videos/6_1.mp4",
+      },
+      {
+        t: "بواسطة مصطفى صبحي، فريق MedFrame",
+        poster: "/videos/DrAmmar_Depigmentation_reel.webp",
+        video: "/videos/DrAmmar_Depigmentation_reel.mp4",
+      },
+    ],
     compare: {
       raw: "لقطات خام",
       edited: "مونتاج ميدفريم",
