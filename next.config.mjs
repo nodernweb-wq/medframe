@@ -15,7 +15,7 @@ export default {
   poweredByHeader: false,
   reactStrictMode: true,
   compress: true,
-  images: { qualities: [60, 70, 75, 80], formats: ["image/avif", "image/webp"], deviceSizes: [360, 414, 640, 828, 1080, 1440, 1920], minimumCacheTTL: 31536000 },
+  images: { unoptimized: true, qualities: [60, 70, 75, 80], formats: ["image/avif", "image/webp"], deviceSizes: [360, 414, 640, 828, 1080, 1440, 1920], minimumCacheTTL: 31536000 },
   async headers() {
     const sec = [
       ...(dev ? [] : [{ key: "Content-Security-Policy", value: csp }]),
