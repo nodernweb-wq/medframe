@@ -186,21 +186,13 @@ const EN = {
         poster: "/videos/not all.webp",
         video: "/videos/not all.mp4",
       },
-      {
-        t: "by Mostafa sobhy, MedFrame Team",
-        poster: "/videos/DR Shahen_Smile_Design.webp",
-        video: "/videos/DR Shahen_Smile_Design.mp4",
-      },
+      //{t: "by Mostafa sobhy, MedFrame Team",poster: "/videos/DR Shahen_Smile_Design.webp",video: "/videos/DR Shahen_Smile_Design.mp4",},
       {
         t: "by Ayat Sobhi, MedFrame Team",
         poster: "/videos/video3.webp",
         video: "/videos/video3.mp4",
       },
-      {
-        t: "by Mostafa sobhy, MedFrame Team",
-        poster: "/videos/Comp 1_7.webp",
-        video: "/videos/Comp 1_7.mp4",
-      },
+      //{t: "by Mostafa sobhy, MedFrame Team",poster: "/videos/Comp 1_7.webp",video: "/videos/Comp 1_7.mp4",},
       {
         t: "by Ayat Sobhi, MedFrame Team",
         poster: "/videos/6_1.webp",
